@@ -1,0 +1,17 @@
+{
+  "name": "pet-api-client",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "REST API client with queue-based request management",
+  "main": "src/client/index.js",
+  "scripts": {
+    "server": "node src/server/server.js",
+    "test": "node tests/test.js",
+    "test:debug": "DEBUG=api-client node tests/test.js",
+    "dev": "node tests/test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "debug": "^4.3.4"
+  }
+}
